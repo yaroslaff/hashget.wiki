@@ -61,3 +61,8 @@ $ hashget-admin --purge -p wp --hp all
 $ hashget-admin --purge --hp all
 ```
 </details>
+
+# Update HashDB with locally installed packages
+```shell
+sudo bin/hashget --index /var/lib/dpkg/
+```
