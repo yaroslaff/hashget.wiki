@@ -64,5 +64,13 @@ $ hashget-admin --purge --hp all
 
 # Update HashDB with locally installed packages
 ```shell
-sudo bin/hashget --index /var/lib/dpkg/
+xenon@braconnier:~/repo/hashget$ sudo bin/hashget --index /var/lib/dpkg/
+Development hashget hashdb repository
+https://github.com/yaroslaff/hashget
+submitting http://snapshot.debian.org/archive/debian/20190305T161947Z/pool/main/a/accountsservice/accountsservice_0.6.45-2_amd64.deb
+uploading accountsservice_0.6.45-2_amd64.deb (75.3K) to https://hashdb.okerr.com/submit
+Submit 200 OK
+submitting http://snapshot.debian.org/archive/debian/20190302T032754Z/pool/main/a/acl/acl_2.2.53-4_amd64.deb
+uploading acl_2.2.53-4_amd64.deb (58.9K) to https://hashdb.okerr.com/submit
+Submit 200 OK
 ```
